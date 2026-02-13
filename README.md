@@ -1,1 +1,1 @@
-# text-summarization-oroject
+# text-summarization-project
